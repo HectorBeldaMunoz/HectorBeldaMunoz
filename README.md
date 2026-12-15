@@ -88,19 +88,22 @@ Trabajo de Fin de Grado: Análisis estadístico del rendimiento de los delantero
 
 ## Proyectos destacados
 
-### Análisis estadístico del rendimiento de los delanteros de LaLiga
 
-Trabajo de Fin de Grado orientado al estudio y comparación del rendimiento y la eficiencia de los delanteros de LaLiga mediante técnicas de análisis estadístico.
+### [Análisis de eficiencia de jugadores ofensivos de LaLiga mediante DEA](https://github.com/HectorBeldaMunoz/laliga-player-efficiency-dea)
 
-- Estadística aplicada al deporte.
-- Tratamiento e interpretación de datos.
-- Análisis comparativo del rendimiento deportivo.
-- Evaluación de la eficiencia de los jugadores.
-- Interpretación de resultados y conclusiones.
+Trabajo de Fin de Grado basado en la aplicación del Análisis Envolvente de Datos (DEA) para evaluar la eficiencia de 73 jugadores ofensivos de LaLiga EA Sports 2024/2025.
 
-**Calificación: 9/10 — Sobresaliente**
+- Modelización matemática mediante modelos CCR y BCC.
+- Optimización mediante programación lineal.
+- Estadística no paramétrica y contraste de hipótesis.
+- Análisis de sensibilidad y supereficiencia.
+- Visualización de datos y análisis del valor de mercado.
 
-*Repositorio pendiente de publicación.*
+**Tecnologías:** R, RStudio, deaR, tidyverse, dplyr y ggplot2.
+
+**Calificación:** 9/10 — Sobresaliente.
+
+[Consultar proyecto, metodología y código fuente](https://github.com/HectorBeldaMunoz/laliga-player-efficiency-dea)
 
 ### Retail Analytics — Planificación comercial e inventario
 
