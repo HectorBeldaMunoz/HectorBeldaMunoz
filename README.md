@@ -21,7 +21,7 @@ Máster Universitario en Big Data y Ciencia de Datos
 
 **Universidad Miguel Hernández de Elche (UMH)**  
 Grado en Estadística Empresarial  
-2021 – 2026
+2022 – 2026
 
 Trabajo de Fin de Grado: Análisis estadístico del rendimiento de los delanteros de LaLiga.
 
