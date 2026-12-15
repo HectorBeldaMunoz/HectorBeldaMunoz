@@ -1,17 +1,17 @@
 
 # Hola, soy Héctor Belda Muñoz
 
-### Data Science | Machine Learning | Predictive Analytics
+### Data Science | Estadística Aplicada | Big Data | Modelización Predictiva
 
 ## Sobre mí
 
 Soy graduado en Estadística Empresarial por la Universidad Miguel Hernández de Elche (UMH) y actualmente estoy cursando el Máster Universitario en Big Data y Ciencia de Datos en la Universidad Internacional de Valencia (VIU).
 
-Mi principal interés profesional se centra en la ciencia de datos, el aprendizaje automático, la modelización estadística y el desarrollo de modelos predictivos.
+Mi interés profesional se centra en la ciencia de datos y la aplicación de métodos estadísticos, matemáticos y computacionales para extraer conocimiento, identificar patrones, desarrollar modelos y resolver problemas reales.
 
-Busco combinar mis conocimientos en estadística, matemáticas, programación y gestión empresarial para identificar patrones, realizar predicciones y resolver problemas reales mediante los datos.
+Me interesa especialmente la modelización estadística, el análisis predictivo, el aprendizaje automático, la optimización y el procesamiento de grandes volúmenes de datos.
 
-Además, cuento con experiencia profesional en consultoría Lean, análisis de procesos y mejora continua.
+Mi formación combina estadística, programación y conocimiento empresarial, complementada con experiencia profesional en consultoría Lean, análisis de procesos y mejora continua.
 
 ## Formación académica
 
@@ -21,7 +21,7 @@ Máster Universitario en Big Data y Ciencia de Datos
 
 **Universidad Miguel Hernández de Elche (UMH)**  
 Grado en Estadística Empresarial  
-2022 – 2026
+2021 – 2026
 
 Trabajo de Fin de Grado: Análisis estadístico del rendimiento de los delanteros de LaLiga.
 
@@ -29,19 +29,32 @@ Trabajo de Fin de Grado: Análisis estadístico del rendimiento de los delantero
 
 ## Áreas de conocimiento e interés
 
-- Data Science y Machine Learning
-- Análisis predictivo
-- Modelización estadística
-- Análisis exploratorio de datos (EDA)
-- Econometría
-- Series temporales y forecasting
-- Minería de datos
-- Investigación operativa
-- Optimización de recursos
-- Simulación de sistemas
-- Big Data
-- Business Intelligence
-- Análisis y mejora de procesos
+### Ciencia de datos y estadística
+
+- Estadística aplicada e inferencia estadística.
+- Análisis exploratorio de datos (EDA).
+- Modelización estadística.
+- Econometría.
+- Análisis predictivo.
+- Series temporales y forecasting.
+- Minería de datos.
+- Machine Learning.
+- Inteligencia artificial.
+
+### Matemáticas, optimización y negocio
+
+- Investigación operativa.
+- Optimización matemática y de recursos.
+- Simulación de sistemas.
+- Análisis económico y financiero.
+- Análisis y mejora de procesos.
+- Business Intelligence.
+
+### Ingeniería y tratamiento de datos
+
+- Bases de datos relacionales y NoSQL.
+- Preparación y transformación de datos.
+- Big Data y procesamiento distribuido (en formación).
 
 ## Tecnologías y herramientas
 
@@ -67,7 +80,7 @@ Trabajo de Fin de Grado: Análisis estadístico del rendimiento de los delantero
 ### Business Intelligence y visualización
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge)
 
 ### Big Data — Próximo aprendizaje
 
@@ -77,12 +90,13 @@ Trabajo de Fin de Grado: Análisis estadístico del rendimiento de los delantero
 
 ### Análisis estadístico del rendimiento de los delanteros de LaLiga
 
-Trabajo de Fin de Grado centrado en el estudio y comparación del rendimiento y la eficiencia de los delanteros de LaLiga mediante técnicas de análisis estadístico.
+Trabajo de Fin de Grado orientado al estudio y comparación del rendimiento y la eficiencia de los delanteros de LaLiga mediante técnicas de análisis estadístico.
 
 - Estadística aplicada al deporte.
-- Análisis e interpretación de datos.
-- Comparación del rendimiento deportivo.
+- Tratamiento e interpretación de datos.
+- Análisis comparativo del rendimiento deportivo.
 - Evaluación de la eficiencia de los jugadores.
+- Interpretación de resultados y conclusiones.
 
 **Calificación: 9/10 — Sobresaliente**
 
@@ -112,15 +126,16 @@ Noviembre de 2025 – Mayo de 2026 | Prácticas extracurriculares
 Participación en un proyecto de implantación de la norma EN 9100 en el sector aeroespacial.
 
 - Análisis de desviaciones (GAP Analysis).
-- Revisión de documentación y procesos empresariales.
+- Preparación y revisión de documentación de diferentes departamentos.
 - Identificación de oportunidades de mejora.
 - Apoyo en la preparación de auditorías internas y externas.
+- Análisis y mejora de procesos empresariales.
 
 ### Operador logístico — Hefame
 
 Noviembre de 2025 – Junio de 2026
 
-Experiencia en operaciones logísticas, preparación y verificación de pedidos y procedimientos de calidad.
+Experiencia en operaciones logísticas, preparación y verificación de pedidos, siguiendo procedimientos de calidad y seguridad.
 
 ### Dependiente — Pull&Bear
 
@@ -131,24 +146,26 @@ Experiencia en operaciones retail, gestión de mercancía, reposición de produc
 ## Formación complementaria
 
 - Inteligencia Artificial Generativa para desarrollo web y productividad personal — UMH (25 horas).
-- Formación en Microsoft Excel — UMH (25 horas).
+- Microsoft Excel — UMH (25 horas).
 
 ## Idiomas
 
-- Inglés — B1 Cambridge.
+- Inglés — B1 (Cambridge).
 - Valenciano — B2.
 
 ## Objetivos profesionales
 
-Interesado especialmente en oportunidades profesionales relacionadas con:
+Interesado en desarrollar mi carrera profesional en proyectos relacionados con:
 
-- Data Science
-- Machine Learning
-- Predictive Analytics
-- Statistical Modelling
-- Artificial Intelligence
-- Forecasting
-- Data & AI Consulting
+- Data Science.
+- Modelización estadística y matemática.
+- Análisis predictivo.
+- Machine Learning e inteligencia artificial.
+- Econometría y análisis cuantitativo.
+- Series temporales y forecasting.
+- Optimización y simulación.
+- Big Data.
+- Consultoría de datos y tecnología.
 
 ## Contacto
 
