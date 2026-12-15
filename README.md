@@ -5,7 +5,7 @@
 
 ## Sobre mí
 
-Soy graduado en Estadística Empresarial por la Universidad Miguel Hernández de Elche (UMH) y actualmente estoy cursando el Máster Universitario en Big Data y Ciencia de Datos en la Universidad Internacional de Valencia (VIU).
+Soy graduado en Estadística Empresarial por la Universidad Miguel Hernández de Elche (UMH) y actualmente estoy cursando el Máster Universitario en Big Data y Ciencia de Datos en la Universidad Internacional de Valencia (VIU) de manera 100% online.
 
 Mi interés profesional se centra en la ciencia de datos y la aplicación de métodos estadísticos, matemáticos y computacionales para extraer conocimiento, identificar patrones, desarrollar modelos y resolver problemas reales.
 
